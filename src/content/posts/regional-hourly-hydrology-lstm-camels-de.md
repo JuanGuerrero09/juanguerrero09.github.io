@@ -4,7 +4,7 @@ description: "[TODO: Resumen en 1-2 frases del objetivo, experimentos y hallazgo
 pubDatetime: 2026-12-14T14:00:00Z
 tags: ["hydrology", "deep-learning", "lstm", "camels-de", "msc-thesis"]
 featured: true
-draft: false
+draft: true
 ---
 
 <!--
