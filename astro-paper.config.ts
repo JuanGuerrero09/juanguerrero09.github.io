@@ -5,11 +5,11 @@ export default defineAstroPaperConfig({
     url: "https://juanguerrero09.github.io/",
     title: "Hydro & ML Notes",
     description:
-      "Notas técnicas sobre hidrología, pronóstico de crecidas, deep learning y software científico.",
+      "Technical notes on hydrology, flood forecasting, deep learning, and scientific software.",
     author: "Juan David Guerrero",
     profile: "https://juanguerrero09.github.io/about/",
     ogImage: "default-og.jpg",
-    lang: "es",
+    lang: "en",
     timezone: "Europe/Amsterdam",
     dir: "ltr",
   },

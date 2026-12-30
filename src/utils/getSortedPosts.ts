@@ -7,9 +7,16 @@ import { postFilter } from "./postFilter";
  *
  * Note: filtering respects drafts and scheduled posts via `postFilter()`.
  */
-export function getSortedPosts(posts: CollectionEntry<"posts">[]) {
+export function getSortedPosts(
+  posts: CollectionEntry<"posts">[],
+  locale?: string
+) {
   return posts
-    .filter(postFilter)
+    .filter(
+      post =>
+        postFilter(post) &&
+        (!locale || (post.data.lang ?? "en") === locale)
+    )
     .sort(
       (a, b) =>
         Math.floor(

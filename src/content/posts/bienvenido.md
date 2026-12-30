@@ -2,6 +2,7 @@
 title: "Bienvenido a mi sitio"
 description: "Primer artículo de este espacio personal."
 pubDatetime: 2026-11-14T00:00:00Z
+lang: "es"
 tags: ["bienvenida"]
 featured: false
 ---

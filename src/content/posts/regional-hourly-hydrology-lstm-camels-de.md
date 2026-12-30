@@ -2,6 +2,7 @@
 title: "[TODO: Título del post — ej. De LSTM diario a hidrología horaria multi-escala en CAMELS-DE-1h]"
 description: "[TODO: Resumen en 1-2 frases del objetivo, experimentos y hallazgo principal]"
 pubDatetime: 2026-12-14T14:00:00Z
+lang: "es"
 tags: ["hydrology", "deep-learning", "lstm", "camels-de", "msc-thesis"]
 featured: true
 draft: true

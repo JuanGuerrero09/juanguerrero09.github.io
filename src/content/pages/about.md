@@ -1,44 +1,42 @@
 ---
-title: "Sobre mí"
-description: "Ingeniería hidráulica, hidrología computacional, deep learning y pronóstico de crecidas."
+title: "About"
+description: "Hydraulic engineering, computational hydrology, deep learning, and flood forecasting."
 ---
 
-Soy Juan David Guerrero, ingeniero civil (Universidad Industrial de Santander) y
-estudiante del Máster Erasmus Mundus en **Flood Risk Management** (TU Dresden,
-IHE Delft, UPC y University of Ljubljana). Actualmente vivo en Delft, Países
-Bajos.
+I am Juan David Guerrero, a civil engineer (Universidad Industrial de Santander)
+and an Erasmus Mundus MSc student in **Flood Risk Management** (TU Dresden, IHE
+Delft, UPC, and University of Ljubljana). I currently live in Delft, the
+Netherlands.
 
-## En qué estoy trabajando
+## What I am working on
 
-Mi investigación de tesis de maestría (en colaboración con **IHE Delft** y el
-**ECMWF**) se centra en el pronóstico horario de crecidas mediante redes
-neuronales multi-escala (`MF-LSTM`, `MTS-LSTM`) sobre cuencas alemanas
-(`CAMELS-DE-1h`), el análisis de *domain shift* al acoplar pronósticos
-meteorológicos operativos (`AIFS`, `IFS`) y el *downscaling* probabilístico de
-precipitación horaria.
+My MSc thesis research (in collaboration with **IHE Delft** and **ECMWF**)
+focuses on hourly flood forecasting with multi-scale neural networks
+(`MF-LSTM`, `MTS-LSTM`) over German catchments (`CAMELS-DE-1h`), domain shift
+analysis when coupling operational weather forecasts (`AIFS`, `IFS`), and
+probabilistic temporal downscaling of hourly precipitation.
 
-Antes del máster trabajé más de dos años como ingeniero hidráulico en el
-departamento de Agua de **IDOM** (Madrid), donde combiné modelación hidráulica y
-análisis de transitorios (`WANDA`) con desarrollo en Python y Go para
-automatizar calibración de parámetros, análisis de sensibilidad y generación de
-reportes.
+Before the MSc, I worked for over two years as a hydraulic engineer in the Water
+department at **IDOM** (Madrid), combining hydraulic modeling and transient
+analysis (`WANDA`) with Python and Go tooling to automate parameter calibration,
+sensitivity analysis, and reporting.
 
-## Open source y proyectos
+## Open source and projects
 
-- **[hourly-hydrology](https://github.com/juanguerrero09/hourly-hydrology):**
-  implementación modular en PyTorch de modelos regionales lluvia-escorrentía
-  (`LSTM`, `EA-LSTM`, `MF-LSTM`, `MTS-LSTM`) con particiones sin fuga de datos y
-  evaluación en eventos extremos.
-- **[Pysheds](https://github.com/mdbartos/pysheds):** miembro y contribuidor en
-  migración de ejemplos a la API orientada a objetos, corrección de errores y
-  documentación.
+- **[hourly-hydrology](https://github.com/JuanGuerrero09/hourly-hydrology):**
+  modular PyTorch implementation of regional rainfall-runoff models (`LSTM`,
+  `EA-LSTM`, `MF-LSTM`, `MTS-LSTM`) with leakage-free splits and extreme-event
+  evaluation.
+- **[Pysheds](https://github.com/mdbartos/pysheds):** member and contributor
+  working on migrating examples to the object-oriented API, bug fixes, and
+  documentation.
 
-## Qué encontrarás en este sitio
+## What you will find here
 
-- Bitácoras técnicas y resultados de experimentos de hidrología y *machine learning*.
-- Notas de arquitectura, código reproducible y lecciones aprendidas durante la tesis.
-- Mi [CV actualizado en PDF](/cv.pdf).
+- Technical logs and results from hydrology and machine learning experiments.
+- Notes on model architecture, reproducible code, and lessons from my thesis.
+- My [up-to-date CV in PDF](/cv.pdf).
 
-Puedes encontrarme en [GitHub](https://github.com/JuanGuerrero09),
-[LinkedIn](https://www.linkedin.com/in/juanguerrero09/) o escribirme a
+You can find me on [GitHub](https://github.com/JuanGuerrero09),
+[LinkedIn](https://www.linkedin.com/in/juanguerrero09/), or reach out at
 [juanguerrero09mc@gmail.com](mailto:juanguerrero09mc@gmail.com).

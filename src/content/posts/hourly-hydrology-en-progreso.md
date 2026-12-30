@@ -2,6 +2,8 @@
 title: "En progreso: modelado hidrológico horario con deep learning"
 description: "Nota breve sobre el trabajo actual en el repositorio hourly-hydrology para predicción horaria de caudales."
 pubDatetime: 2026-12-30T12:00:00Z
+lang: "es"
+translationKey: "hourly-hydrology-intro"
 tags: ["hydrology", "deep-learning", "lstm", "hourly-hydrology"]
 featured: true
 draft: false
