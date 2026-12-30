@@ -3,15 +3,14 @@ import { defineAstroPaperConfig } from "./src/types/config";
 export default defineAstroPaperConfig({
   site: {
     url: "https://juanguerrero09.github.io/",
-    title: "Juan Guerrero",
+    title: "Hydro & ML Notes",
     description:
-      "Sitio personal sobre ingeniería, programación y aprendizaje.",
+      "Notas técnicas sobre hidrología, pronóstico de crecidas, deep learning y software científico.",
     author: "Juan David Guerrero",
     profile: "https://juanguerrero09.github.io/about/",
     ogImage: "default-og.jpg",
     lang: "es",
-    // Cambia esto por tu zona horaria (por ejemplo, "America/Bogota").
-    timezone: "UTC",
+    timezone: "Europe/Amsterdam",
     dir: "ltr",
   },
   posts: {
@@ -32,9 +31,8 @@ export default defineAstroPaperConfig({
   },
   socials: [
     { name: "github", url: "https://github.com/JuanGuerrero09" },
-    // Añade tus redes cuando quieras, por ejemplo:
-    // { name: "linkedin", url: "https://www.linkedin.com/in/tu-usuario/" },
-    // { name: "mail", url: "mailto:tu-correo@ejemplo.com" },
+    { name: "linkedin", url: "https://www.linkedin.com/in/juanguerrero09/" },
+    { name: "mail", url: "mailto:juanguerrero09mc@gmail.com" },
   ],
   shareLinks: [
     { name: "whatsapp", url: "https://wa.me/?text=" },

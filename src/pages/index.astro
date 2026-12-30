@@ -53,9 +53,10 @@ const homePath = getRelativeLocaleUrl(locale, "");
       </a>
 
       <p>
-        Bienvenido a mi espacio personal sobre ingeniería, programación y
-        aprendizaje. Aquí comparto notas, proyectos y las cosas que voy
-        descubriendo por el camino.
+        Ingeniero civil y estudiante del Máster Erasmus Mundus en Flood Risk
+        Management. Trabajo en la intersección entre hidrología, pronóstico de
+        crecidas, deep learning y software científico. Aquí documento
+        experimentos, notas técnicas y herramientas open source.
       </p>
       <p class="mt-2">
         Conoce más{" "}
@@ -64,6 +65,15 @@ const homePath = getRelativeLocaleUrl(locale, "");
           href={getRelativeLocaleUrl(locale, "about")}
         >
           sobre mí
+        </LinkButton>{" "}
+        o revisa mi{" "}
+        <LinkButton
+          class="hover:text-accent underline decoration-dashed underline-offset-4"
+          href="/cv.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          CV en PDF
         </LinkButton>.
       </p>
       {
